@@ -3,9 +3,10 @@
 import os
 
 SENTENCE = (
-    "Add a weekly duo badge that two profiles mint only after both check in "
-    "on three straight days, so every invite creates a shared streak neither "
-    "partner wants to break, three daily check-ins each, and two mints."
+    "Add a Partner Streak badge: two profiles paired by invite mint "
+    "it together only after both check in on the same three days, so each "
+    "invite takes both partners through three days of check-ins, ends in "
+    "two badge mints, and resets weekly."
 )
 
 
